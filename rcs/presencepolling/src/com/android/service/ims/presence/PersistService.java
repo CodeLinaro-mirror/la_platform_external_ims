@@ -197,7 +197,7 @@ public class PersistService extends Service {
 
         // save the presence information.
         ArrayList<RcsPresenceInfo> rcsPresenceInfoList = intent.getParcelableArrayListExtra(
-                RcsPresence.EXTRA_PRESENCE_INFO_LIST);
+                RcsPresence.EXTRA_PRESENCE_INFO_LIST, RcsPresenceInfo.class);
         boolean updateLastTimestamp = intent.getBooleanExtra("updateLastTimestamp", true);
         logger.print("updateLastTimestamp=" + updateLastTimestamp +
                 " RcsPresenceInfoList=" + rcsPresenceInfoList);
